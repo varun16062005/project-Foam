@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Foam — Shape Studio</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main id="app">
+    <canvas id="scene"></canvas>
+
+    <header class="topbar">
+      <div class="brand">FOAM</div>
+      <div class="top-status"><span class="status-dot"></span> Interactive shape studio</div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">MEMORY FOAM SHAPE STUDIO</p>
+      <h1>What should the foam become?</h1>
+      <p class="subtitle">
+        Enter a shape, choose an example, then drag the foam to deform it.
+      </p>
+
+      <div class="search-row">
+        <input
+          id="shapeInput"
+          type="text"
+          autocomplete="off"
+          placeholder="Try: hand, human, cat, dog, LinkedIn, butterfly..."
+          aria-label="Desired shape"
+        />
+        <button id="transformButton">Transform</button>
+      </div>
+
+      <div class="examples">
+        <span>Examples:</span>
+        <button data-shape="human">Human</button>
+        <button data-shape="hand">Hand</button>
+        <button data-shape="cat">Cat</button>
+        <button data-shape="dog">Dog</button>
+        <button data-shape="butterfly">Butterfly</button>
+        <button data-shape="linkedin">LinkedIn</button>
+        <button data-shape="instagram">Instagram</button>
+        <button data-shape="network">Social network</button>
+      </div>
+
+      <div id="shapeMessage" class="shape-message">Showing: Organic Foam</div>
+    </section>
+
+    <section class="tips">
+      <strong>Drag the material</strong>
+      <span>Press and pull inside the foam to reshape it.</span>
+    </section>
+
+    <div class="controls">
+      <button id="reset">Organic</button>
+      <button id="spin">Auto rotate: On</button>
+    </div>
+  </main>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
